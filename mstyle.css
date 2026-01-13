@@ -1,0 +1,167 @@
+:root {
+    --primary-color: #8B4513; /* Terracotta Color */
+    --secondary-color: #2F4F4F; /* Dark Slate Gray */
+    --bg-color: #fdfbf7; /* Old Paper White */
+    --text-color: #333;
+    --accent-color: #d2b48c; /* Tan */
+}
+
+body {
+    font-family: 'Georgia', serif; /* Serif for magazine feel */
+    line-height: 1.8;
+    color: var(--text-color);
+    background-color: #cadcfc; /* Light blue background */
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: var(--secondary-color);
+    margin-bottom: 0.5em;
+}
+
+/* Hero Section */
+header.hero {
+    background-image: linear-gradient(rgba(162, 128, 96, 0.5), rgba(0, 0, 0, 0.5)), url('Gokul_Medh_06.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+header.hero h1 {
+    font-size: 3.5rem;
+    margin: 0;
+    color: cyan;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+header.hero p {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Container */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* Article Meta */
+.byline {
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    color: var(--primary-color);
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+    letter-spacing: 1px;
+}
+
+/* Content Styling */
+p.intro {
+    font-size: 1.3rem;
+    color: #000;
+    font-weight: bold;
+}
+
+/* Images */
+figure {
+    margin: 40px 0;
+    border: #000 solid 4px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: #666;
+    text-align: center;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Blockquote */
+blockquote {
+    background-color: #fff;
+    border-left: 5px solid var(--primary-color);
+    margin: 30px 0;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+blockquote h4 {
+    color: var(--primary-color);
+    margin-top: 0;
+}
+
+/* Table */
+.travel-notebook {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: white;
+}
+
+.travel-notebook th, .travel-notebook td {
+    border: 1px solid #ddd;
+    background-color: lightblue;
+    padding: 15px;
+    text-align: left;
+}
+
+.travel-notebook th {
+    background-color: var(--secondary-color);
+    color: white;
+    width: 30%;
+}
+
+/* Footer */
+footer {
+    background-color: var(--secondary-color);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+    font-family: sans-serif;
+}
+
+/* Feature Box Style */
+.feature-box {
+    background-color: #eaddcf; 
+    border: 1px solid #d2b48c;
+    border-left: 6px solid #2F4F4F; 
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 4px;
+}
+
+.feature-box h3 {
+    margin-top: 0;
+    color: #8B4513;
+    font-size: 1.4rem;
+}
+
+.feature-box p {
+    margin-bottom: 0;
+    font-size: 1.05rem;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    header.hero h1 { font-size: 2.5rem; }
+    .container { padding: 20px; }
+}
